@@ -1,0 +1,28 @@
+{
+  "name": "vue-webav-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CuiMuxuan/vue-webav-demo.git"
+  },
+  "homepage": "https://cuimuxuan.github.io/vue-webav-demo/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@webav/av-canvas": "^1.2.8",
+    "@webav/av-cliper": "^1.2.8",
+    "@webav/av-recorder": "^1.2.8",
+    "vue": "^3.5.30",
+    "vue-router": "^4.6.4",
+    "vue-timeline-editor": "^0.1.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "vite": "^8.0.0"
+  }
+}

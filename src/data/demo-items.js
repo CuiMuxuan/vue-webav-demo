@@ -1,0 +1,117 @@
+﻿export const demoItems = [
+  {
+    id: 'index',
+    title: '前言',
+    path: '/demo/index',
+    component: () => import('../views/demo/DemoIndex.vue'),
+  },
+  {
+    id: '1_1-decode-video',
+    title: '1.1 解码视频',
+    path: '/demo/1_1-decode-video',
+    component: () => import('../views/demo/DemoDecodeVideo.vue'),
+  },
+  {
+    id: '1_2-decode-audio',
+    title: '1.2 解码音频',
+    path: '/demo/1_2-decode-audio',
+    component: () => import('../views/demo/DemoDecodeAudio.vue'),
+  },
+  {
+    id: '1_3-decode-image',
+    title: '1.3 解码动图',
+    path: '/demo/1_3-decode-image',
+    component: () => import('../views/demo/DemoDecodeImage.vue'),
+  },
+  {
+    id: '1_4-play-video',
+    title: '1.4 解码播放',
+    path: '/demo/1_4-play-video',
+    component: () => import('../views/demo/DemoPlayVideo.vue'),
+  },
+  {
+    id: '2_1-concat-video',
+    title: '2.1 视频合成',
+    path: '/demo/2_1-concat-video',
+    component: () => import('../views/demo/DemoConcatVideo.vue'),
+  },
+  {
+    id: '2_2-video-add-audio',
+    title: '2.2 视频配音',
+    path: '/demo/2_2-video-add-audio',
+    component: () => import('../views/demo/DemoVideoAddAudio.vue'),
+  },
+  {
+    id: '2_3-audio-mixin',
+    title: '2.3 音频合成',
+    path: '/demo/2_3-audio-mixin',
+    component: () => import('../views/demo/DemoAudioMixin.vue'),
+  },
+  {
+    id: '2_4-video-embed-subtitle',
+    title: '2.4 嵌入字幕',
+    path: '/demo/2_4-video-embed-subtitle',
+    component: () => import('../views/demo/DemoVideoEmbedSubtitle.vue'),
+  },
+  {
+    id: '2_5-video-compsite-and-concat',
+    title: '2.5 合成再拼接',
+    path: '/demo/2_5-video-compsite-and-concat',
+    component: () => import('../views/demo/DemoVideoCompositeConcat.vue'),
+  },
+  {
+    id: '2_6-custom-clip',
+    title: '2.6 自定义素材',
+    path: '/demo/2_6-custom-clip',
+    component: () => import('../views/demo/DemoCustomClip.vue'),
+  },
+  {
+    id: '3_1-chromakey-image',
+    title: '3.1 图片抠像',
+    path: '/demo/3_1-chromakey-image',
+    component: () => import('../views/demo/DemoChromakeyImage.vue'),
+  },
+  {
+    id: '3_2-chromakey-video',
+    title: '3.2 视频抠像',
+    path: '/demo/3_2-chromakey-video',
+    component: () => import('../views/demo/DemoChromakeyVideo.vue'),
+  },
+  {
+    id: '4_1-recorder-usermedia',
+    title: '4.1 摄像头录制',
+    path: '/demo/4_1-recorder-usermedia',
+    component: () => import('../views/demo/DemoRecorderUsermedia.vue'),
+  },
+  {
+    id: '4_2-recorder-avcanvas',
+    title: '4.2 直播录制',
+    path: '/demo/4_2-recorder-avcanvas',
+    component: () => import('../views/demo/DemoRecorderAvcanvas.vue'),
+  },
+  {
+    id: '5_1-link',
+    title: '5.1 外部产品与 DEMO',
+    path: '/demo/5_1-link',
+    component: () => import('../views/demo/DemoLinks.vue'),
+  },
+  {
+    id: '6_1-video-thumbnails',
+    title: '6.1 缩略图',
+    path: '/demo/6_1-video-thumbnails',
+    component: () => import('../views/demo/DemoVideoThumbnails.vue'),
+  },
+  {
+    id: '6_3-split-track',
+    title: '6.3 轨道分离',
+    path: '/demo/6_3-split-track',
+    component: () => import('../views/demo/DemoSplitTrack.vue'),
+  },
+  {
+    id: '6_4-video-editor',
+    title: '6.4 视频剪辑',
+    path: '/demo/6_4-video-editor',
+    component: () => import('../views/demo/DemoVideoEditor.vue'),
+  },
+];
+
